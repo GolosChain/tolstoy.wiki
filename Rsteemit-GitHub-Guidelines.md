@@ -8,7 +8,7 @@ After review of each github issue, the issue should either be marked with a mile
 
 ## Workflow for GitHub Issues
 
-**Create a new branch for each issue using the issue number** and a brief mnemonic description using dashes as word separators (e.g. 500-crytpo-api). If the branch is being used for several tightly related issues, select the most appropriate issue and link the other issues to that issue in GitHub.
+**Create a new branch for each issue using the issue number** and a brief mnemonic description using dashes as word separators (e.g. 500-crypto-api). If the branch is being used for several tightly related issues, select the most appropriate issue and link the other issues to that issue in GitHub.
 
 When the new branch has been adequately tested it (or if it is not possible to test it on its own), merge it into the _integration_ branch to allow it be tested against other code commits for possible interactions.
 
@@ -22,4 +22,4 @@ Anyone can assign themselves to an unassigned issue. If you wish to work on a is
 
 ## GitHub Labels
 
-GitHub labels are very useful for categorizing issues in terms of severity, task difficulty, impact (e.g. causes a hardfork), etc. However, they become less useful as categorizations if new labels with overlapping meanings are created, so please be sure there are no similar labels before creating new ones.
+GitHub labels are very useful for categorizing issues in terms of severity, task difficulty, impact (e.g. causes a hardfork), etc. However, they become less useful as categorizations if new labels with overlapping meanings are created, so please be sure there are no [similar labels](https://github.com/Rsteem/rsteemit.com/wiki/Labels) before creating new ones.
